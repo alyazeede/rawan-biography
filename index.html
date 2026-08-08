@@ -1,0 +1,368 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="سيرة أدبية موثقة للكاتبة العُمانية روان ناصر الكلبانية، مؤلفة المجموعة القصصية خارج الإطار.">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <meta name="theme-color" content="#20342c">
+  <title>روان ناصر الكلبانية — سيرة أدبية خارج الإطار</title>
+  <script>try{if(sessionStorage.getItem('rawan-access')!=='granted')document.documentElement.classList.add('site-locked')}catch(e){document.documentElement.classList.add('site-locked')}</script>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <section class="access-gate" id="accessGate" aria-labelledby="accessTitle">
+    <div class="gate-card">
+      <span class="gate-mark">ر</span>
+      <p class="gate-kicker">أرشيف أدبي خاص</p>
+      <h1 id="accessTitle">روان ناصر<br>الكلبانية</h1>
+      <p>أدخل كلمة المرور للانتقال إلى موقع السيرة الأدبية.</p>
+      <form id="accessForm">
+        <label for="accessPassword">كلمة المرور</label>
+        <div class="password-field">
+          <input id="accessPassword" name="password" type="password" autocomplete="current-password" required aria-describedby="accessError">
+          <button type="button" id="passwordReveal" aria-label="إظهار كلمة المرور">إظهار</button>
+        </div>
+        <p class="access-error" id="accessError" role="alert" aria-live="polite"></p>
+        <button class="gate-submit" type="submit">دخول الموقع <span>←</span></button>
+      </form>
+      <small>هذه بوابة وصول لموقع ثابت، وليست مصادقة خادمية.</small>
+    </div>
+  </section>
+  <div class="reading-progress" aria-hidden="true"><span id="progressBar"></span></div>
+
+  <header class="site-header" id="top">
+    <a class="brand" href="#top" aria-label="العودة إلى البداية">
+      <span class="brand-mark">ر</span>
+      <span><strong>روان ناصر</strong><small>سيرة أدبية موثقة</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">القائمة</button>
+    <nav id="mainNav" aria-label="التنقل الرئيسي">
+      <a href="#biography">السيرة</a>
+      <a href="#book">الكتاب</a>
+      <a href="#timeline">المسار</a>
+      <a href="#writing">الكتابة</a>
+      <a href="#themes">الموضوعات</a>
+      <a href="#archive">الأرشيف</a>
+    </nav>
+    <button class="lock-site" id="lockSite" aria-label="قفل الموقع" title="قفل الموقع">قفل</button>
+    <button class="theme-toggle" id="themeToggle" aria-label="تبديل النمط اللوني" title="تبديل النمط اللوني">◐</button>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-grain" aria-hidden="true"></div>
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><span>كاتبة وقاصّة عُمانية</span> · @w__rawan</p>
+        <h1 id="hero-title">روان ناصر<br><em>الكلبانية</em></h1>
+        <p class="hero-intro">صوتٌ يكتب عن الخوف وصورة الذات والمعنى، ويعبر بين القصة والمقالة والمناظرة والرسم؛ صاحبة المجموعة القصصية <strong>«خارج الإطار»</strong>.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#book">اكتشف الكتاب</a>
+          <a class="button ghost" href="#biography">اقرأ السيرة</a>
+        </div>
+        <dl class="identity-strip">
+          <div><dt>الاسم المؤكد</dt><dd>روان بنت ناصر بن خليفة الكلبانية</dd></div>
+          <div><dt>البلد</dt><dd>سلطنة عُمان</dd></div>
+          <div><dt>التعريف العلني</dt><dd>Writer · أم تميم</dd></div>
+        </dl>
+      </div>
+      <figure class="hero-visual reveal">
+        <div class="image-window"><img src="assets/profile-art.jpg" alt="الصورة الفنية المستخدمة في حساب روان" width="1080" height="1080"></div>
+        <figcaption><span>الصورة الرمزية للحساب</span><code>RAWAN-0327</code></figcaption>
+        <span class="orbit orbit-one" aria-hidden="true">نص</span>
+        <span class="orbit orbit-two" aria-hidden="true">صورة</span>
+        <span class="orbit orbit-three" aria-hidden="true">معنى</span>
+      </figure>
+      <a class="scroll-cue" href="#biography">مرّر لاكتشاف المسار <span>↓</span></a>
+    </section>
+
+    <section class="archive-ribbon" aria-label="إحصاءات الأرشيف">
+      <div><strong class="counter" data-target="327">0</strong><span>ملفًا أصليًا</span></div>
+      <div><strong class="counter" data-target="261">0</strong><span>صورة</span></div>
+      <div><strong class="counter" data-target="66">0</strong><span>فيديو</span></div>
+      <div><strong class="counter" data-target="363">0</strong><span>سجل دليل</span></div>
+      <div><strong class="counter" data-target="515">0</strong><span>إطار فيديو</span></div>
+      <div><strong>2017—2026</strong><span>نطاق زمني محفوظ</span></div>
+    </section>
+
+    <section class="section biography" id="biography" aria-labelledby="bio-title">
+      <header class="section-heading reveal">
+        <p class="kicker">01 · بطاقة تعريف</p>
+        <h2 id="bio-title">كاتبةٌ تبني حضورها<br>بين الحكاية والحُجّة واللون</h2>
+        <p>هذه السيرة تصف ما أعلنته روان وما توثقه المواد المنشورة، ولا تحوّل الصور إلى افتراضات عن حياتها الخاصة أو شخصيتها الداخلية.</p>
+      </header>
+
+      <div class="bio-grid">
+        <article class="prose-card reveal">
+          <p class="dropcap">تظهر روان ناصر الكلبانية في أرشيف حسابها ككاتبة وقاصّة عُمانية متعددة الاهتمامات. تؤلف القصة، وتنشر المقالة الفكرية، وتشارك في المناظرات والفعاليات الثقافية، وتمارس الرسم والتصوير، وتعرض القراءة بوصفها جزءًا من يومها ومن مشروعها الإبداعي.</p>
+          <p>يثبت اسمها الكامل في شهادة مشاركة رسمية صادرة عن وزارة الثقافة والرياضة والشباب ضمن <strong>الملتقى الأدبي والفني السابع والعشرين</strong> في ولاية صور، خلال 20–24 أكتوبر 2024. <a class="ref" href="#source-notes">[RAWAN-0055]</a></p>
+          <p>لا يقدم الحساب سيرة تقليدية مرتبة؛ بل يرسم صورتها عبر ما تختاره للنشر: غلاف كتاب، صفحة مقال، لوحة في طور التشكل، صورة طبيعة، جولة مناظرة، أو لحظة قراءة. ومن هذا التراكم تظهر هوية ثقافية لا تنفصل فيها الكتابة عن الإنصات البصري للعالم.</p>
+        </article>
+
+        <aside class="fact-stack reveal" aria-label="حقائق مؤكدة">
+          <div class="fact-card">
+            <span class="evidence high">A/B · ثقة مرتفعة</span>
+            <h3>هوية موثقة</h3>
+            <p>روان بنت ناصر بن خليفة الكلبانية؛ كاتبة عُمانية وصاحبة «خارج الإطار».</p>
+            <code>RAWAN-0055 · 0057 · 0236</code>
+          </div>
+          <div class="fact-card">
+            <span class="evidence context">C · سياقي</span>
+            <h3>حضور متعدد الوسائط</h3>
+            <p>قصة، مقالة، مناظرة، رسم، تصوير، قراءة، وطبيعة.</p>
+            <code>RAWAN-0168—0327</code>
+          </div>
+          <div class="fact-card">
+            <span class="evidence high">A · معلن</span>
+            <h3>الأمومة في الخطاب العام</h3>
+            <p>تعرّف نفسها بأنها «أم تميم»، مع احترام خصوصية الطفل وعدم جمع تفاصيل تعريفية عنه.</p>
+            <code>RAWAN-0107—0167</code>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="book-feature" id="book" aria-labelledby="book-title">
+      <div class="book-image reveal">
+        <img src="assets/outside-frame-cover.jpg" alt="غلاف المجموعة القصصية خارج الإطار من الأمام والخلف" width="1440" height="1011">
+        <button class="zoom-button" data-lightbox="assets/outside-frame-cover.jpg" aria-label="تكبير غلاف الكتاب">تكبير الغلاف ↗</button>
+      </div>
+      <div class="book-copy reveal">
+        <p class="kicker light">02 · العمل الأبرز</p>
+        <h2 id="book-title">خارج<br><em>الإطار</em></h2>
+        <p class="book-deck">مجموعة قصصية تنتقل إلى عوالم تتجاوز السرد المباشر، وتستخدم الغموض والتأمل لسؤال ما تخبئه الكلمات خلف ظاهر الواقع.</p>
+        <div class="book-meta">
+          <div><span>النوع</span><strong>مجموعة قصصية</strong></div>
+          <div><span>الناشر</span><strong>كنوز المعرفة</strong></div>
+          <div><span>ISBN</span><strong dir="ltr">978-99969-75-99-8</strong></div>
+          <div><span>الإطلاق</span><strong>مرتبط بمعرض مسقط 2024</strong></div>
+        </div>
+        <p>يربط نص الغلاف أثر الكلمات المؤذية في الطفولة بتكوين صور ناقصة عن الذات، بينما تعود الاقتباسات المنشورة إلى الخوف والحلم والمغامرة وخوض الحياة رغم المخاوف. العنوان الداخلي الوحيد المقروء بوضوح في الأرشيف هو قصة <strong>«جنين الأرض»</strong>. <a class="ref light-ref" href="#source-notes">[RAWAN-0054, 0057, 0298—0304]</a></p>
+        <div class="book-trajectory" aria-label="مسار الكتاب">
+          <span>غلاف · ديسمبر 2023</span><i></i><span>معرض مسقط · 2024</span><i></i><span>تلقّي واقتباسات</span><i></i><span>توافر · يناير 2026</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reception" aria-labelledby="reception-title">
+      <header class="section-heading compact reveal">
+        <p class="kicker">03 · في عين القارئ</p>
+        <h2 id="reception-title">كتابٌ يصنع أثرًا… ويترك سؤالًا</h2>
+        <p>تتكرر في آراء القراء ثلاثة مسارات، مع ملاحظات نقدية لا تُخفى وراء المديح.</p>
+      </header>
+      <div class="reception-grid">
+        <article class="quote-card reveal"><span>01</span><h3>الأثر العاطفي</h3><p>تصف مراجعات متعددة القصص بأنها ذات وقع وجداني يستمر بعد إغلاق الكتاب.</p></article>
+        <article class="quote-card reveal"><span>02</span><h3>المفاجأة</h3><p>يتكرر الانتباه إلى النهايات غير المتوقعة وإعادة تفسير ما سبقها.</p></article>
+        <article class="quote-card reveal"><span>03</span><h3>التفكير</h3><p>يرى قراء أن القصص لا تكتفي بالحكاية، بل تدفع إلى التأمل في الفكرة.</p></article>
+        <article class="quote-card critical reveal"><span>04</span><h3>ملاحظة نقدية</h3><p>تظهر آراء ترى أن بعض الأفكار أو النهايات كانت تحتاج مساحة أوسع أو وضوحًا أكبر.</p></article>
+      </div>
+      <p class="method-note"><strong>تنبيه منهجي:</strong> هذه آراء قراء أعادت روان نشرها؛ لا تمثل عينة مستقلة من جميع القراء، ولا تُنسب صياغتها إليها. <a class="ref" href="#source-notes">[RAWAN-0001—0025]</a></p>
+    </section>
+
+    <section class="timeline-section" id="timeline" aria-labelledby="timeline-title">
+      <div class="section-heading inverse reveal">
+        <p class="kicker light">04 · خط زمني</p>
+        <h2 id="timeline-title">تراكمٌ هادئ<br>يصير مشروعًا ثقافيًا</h2>
+      </div>
+      <div class="timeline" role="list">
+        <article class="timeline-item reveal" role="listitem"><time>2017</time><div><h3>أقدم مادة محفوظة</h3><p>بداية النطاق المحلي للأرشيف، لا بالضرورة بداية الكتابة.</p><code>RAWAN-0168</code></div></article>
+        <article class="timeline-item reveal" role="listitem"><time>2019—2021</time><div><h3>المقالة تخرج إلى العلن</h3><p>عناوين مبكرة عن التميز، الإلهام، مراجعة الذات، المثالية والصورة الكاملة.</p><code>RAWAN-0063—0079</code></div></article>
+        <article class="timeline-item reveal" role="listitem"><time>2020—2023</time><div><h3>اتساع المشهد البصري</h3><p>قراءة ورسم وتصوير وأمومة؛ الوسائط تبدأ في بناء هوية واحدة متعددة الطبقات.</p><code>RAWAN-0107—0235</code></div></article>
+        <article class="timeline-item featured reveal" role="listitem"><time>ديسمبر 2023</time><div><h3>ظهور «خارج الإطار»</h3><p>غلاف المجموعة وبياناتها الببليوغرافية، قبل الإطلاق المرتبط بمعرض 2024.</p><code>RAWAN-0236 · 0057</code></div></article>
+        <article class="timeline-item reveal" role="listitem"><time>أكتوبر 2024</time><div><h3>الملتقى الأدبي والفني</h3><p>مشاركة رسمية في الدورة السابعة والعشرين بولاية صور، ضمن فضاء القصة والفن والسينما.</p><code>RAWAN-0026—0055</code></div></article>
+        <article class="timeline-item reveal" role="listitem"><time>2025</time><div><h3>مقالات، مناظرات، فن وجائزة</h3><p>تكثف الحضور الصحفي والثقافي، مع إشعار بفوز في جائزة راشد بن حميد للثقافة والعلوم.</p><code>RAWAN-0082—0106 · 0274—0321</code></div></article>
+        <article class="timeline-item reveal" role="listitem"><time>يناير 2026</time><div><h3>الكتاب مستمر في التداول</h3><p>ظهور جديد للكتاب في إعلان مكتبة بعد مرحلة الإطلاق الأولى.</p><code>RAWAN-0326</code></div></article>
+      </div>
+    </section>
+
+    <section class="section writing" id="writing" aria-labelledby="writing-title">
+      <header class="section-heading reveal">
+        <p class="kicker">05 · المقالة والفكرة</p>
+        <h2 id="writing-title">من مفارقة العنوان<br>إلى سؤال المعنى</h2>
+        <p>يمتد سجل المقالات المؤكدة من 2019 إلى 2025، ويتحول من مراجعة صورة الفرد إلى مساءلة المعرفة والمعنى والقيم.</p>
+      </header>
+
+      <div class="filter-bar reveal" aria-label="ترشيح المقالات">
+        <button class="filter active" data-filter="all">الكل</button>
+        <button class="filter" data-filter="self">الذات والمثالية</button>
+        <button class="filter" data-filter="meaning">المعنى والقيم</button>
+        <button class="filter" data-filter="knowledge">المعرفة</button>
+      </div>
+      <div class="article-list">
+        <article class="article-row reveal" data-category="self"><time>14.03.2019</time><h3>لا تكن مميزًا!</h3><span>المسار</span><code>0063</code></article>
+        <article class="article-row reveal" data-category="self"><time>03.06.2019</time><h3>كذبة الإلهام!</h3><span>المسار</span><code>0064</code></article>
+        <article class="article-row reveal" data-category="self"><time>09.07.2019</time><h3>راجع نفسك</h3><span>المسار</span><code>0065</code></article>
+        <article class="article-row reveal" data-category="self"><time>24.07.2019</time><h3>ضحية المثالية</h3><span>المسار</span><code>0067</code></article>
+        <article class="article-row reveal" data-category="self"><time>05.09.2019</time><h3>انتبهي… هل لديك صوت لتقوليه؟</h3><span>المسار</span><code>0069</code></article>
+        <article class="article-row reveal" data-category="self"><time>28.02.2021</time><h3>الصورة الكاملة</h3><span>المسار</span><code>0079</code></article>
+        <article class="article-row reveal" data-category="knowledge"><time>15.02.2025</time><h3>هل أنت مصاب بالتخمة… معرفيًا؟!</h3><span>جريدة عُمان</span><code>0082 · 0274</code></article>
+        <article class="article-row reveal" data-category="meaning"><time>11.04.2025</time><h3>كيف ينقذنا المعنى من الضياع؟</h3><span>جريدة عُمان</span><code>0083 · 0277</code></article>
+        <article class="article-row reveal" data-category="meaning"><time>06.06.2025</time><h3>أبطال لم نصفق لهم!</h3><span>جريدة عُمان</span><code>0085 · 0296</code></article>
+        <article class="article-row reveal" data-category="meaning"><time>11.10.2025</time><h3>كيف تحدد قيمك لتعيش في رضا؟</h3><span>جريدة عُمان</span><code>0087 · 0319</code></article>
+      </div>
+      <p class="method-note">أُدرجت هنا العناوين مرتفعة الوضوح فقط. أربعة عناوين جزئية بقيت خارج العرض إلى حين مراجعة بشرية.</p>
+    </section>
+
+    <section class="debate-break" aria-label="المناظرات والخطاب العام">
+      <div class="debate-photo reveal"><img src="assets/debates-first-place.jpg" alt="درع المركز الأول في بطولة للمناظرات" loading="lazy"></div>
+      <div class="debate-copy reveal">
+        <p class="kicker light">06 · المناظرات</p>
+        <h2>حين ينتقل الصوت<br>من الصفحة إلى المنصّة</h2>
+        <p>توثق المواد تدريبات وجولات وشهادات وبطولات وطنية، مع إشارة واضحة إلى مركز أول. وتفتح هذه التجربة سؤالًا مهمًا: ماذا أخذت المقالة والقصة من ممارسة الحجة والإنصات للرأي المقابل؟</p>
+        <div class="mini-facts"><span>بطولات وطنية</span><span>جامعة البريمي</span><span>نزوى</span><span>مركز أول</span></div>
+        <a class="ref light-ref" href="#source-notes">[RAWAN-0088—0106]</a>
+      </div>
+    </section>
+
+    <section class="section themes" id="themes" aria-labelledby="themes-title">
+      <header class="section-heading compact reveal">
+        <p class="kicker">07 · خريطة الموضوعات</p>
+        <h2 id="themes-title">ما الذي يعود<br>مرارًا في كتابتها؟</h2>
+      </header>
+      <div class="theme-map reveal" aria-label="موضوعات متكررة">
+        <button class="theme-node large" data-theme="fear">الخوف</button>
+        <button class="theme-node" data-theme="self">صورة الذات</button>
+        <button class="theme-node medium" data-theme="childhood">الطفولة</button>
+        <button class="theme-node" data-theme="perfection">المثالية</button>
+        <button class="theme-node large" data-theme="meaning">المعنى</button>
+        <button class="theme-node medium" data-theme="voice">الصوت والتعبير</button>
+        <button class="theme-node" data-theme="society">الفرد والمجتمع</button>
+        <button class="theme-node" data-theme="moment">عيش اللحظة</button>
+        <button class="theme-node medium" data-theme="reader">القارئ والكاتب</button>
+        <div class="theme-explainer" id="themeExplainer" aria-live="polite">
+          <small>اختر موضوعًا</small>
+          <h3>شبكة لا قائمة</h3>
+          <p>تتقاطع الموضوعات بدل أن تعمل منفصلة: الخوف يرتبط بالطفولة وصورة الذات، والمعنى يرتبط بالقيم والإنجاز والحضور في اللحظة.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery-section" aria-labelledby="gallery-title">
+      <div class="section-heading inverse reveal">
+        <p class="kicker light">08 · الرسم والصورة</p>
+        <h2 id="gallery-title">العمل الفني<br>بوصفه مسارًا</h2>
+        <p>تعرض روان أدوات الرسم ومراحله، لا اللوحة النهائية وحدها؛ وهو حضور بصري يجاور القصة ولا يكتفي بتزيينها.</p>
+      </div>
+      <div class="art-gallery">
+        <figure class="tall reveal"><img src="assets/painting-oman.jpg" alt="لوحة فنية منشورة في حساب روان عام 2025" loading="lazy"><figcaption><span>هوية عُمانية ولون متدفق</span><code>RAWAN-0316</code></figcaption></figure>
+        <figure class="square reveal"><img src="assets/painting-2025.jpg" alt="لوحة بورتريه ملونة منشورة في حساب روان" loading="lazy"><figcaption><span>بورتريه وتجريب لوني</span><code>RAWAN-0279</code></figcaption></figure>
+        <figure class="wide reveal"><img src="assets/reading-taghreebat.jpg" alt="كتاب تغريبة القافر في منشور قراءة" loading="lazy"><figcaption><span>الكتاب كموضوع بصري</span><code>RAWAN-0245</code></figcaption></figure>
+      </div>
+    </section>
+
+    <section class="section reading-map" aria-labelledby="reading-title">
+      <header class="section-heading reveal">
+        <p class="kicker">09 · خريطة القراءة</p>
+        <h2 id="reading-title">رفٌ يمتد من الرواية<br>إلى الوعي والعلاقات</h2>
+        <p>ظهور الكتاب لا يثبت إتمام قراءته؛ لذلك يميز الأرشيف بين التقييم، والتعليق، والقراءة المرجحة، والعرض البصري.</p>
+      </header>
+      <div class="shelf reveal" role="list">
+        <article role="listitem"><span>رواية عُمانية</span><h3>تغريبة القافر</h3><p>زهران القاسمي</p><code>0245 · 0246</code></article>
+        <article role="listitem"><span>رواية عُمانية</span><h3>حارة العلي</h3><p>هدى حمد</p><code>0243</code></article>
+        <article role="listitem"><span>رواية عربية</span><h3>الأعمال الكاملة: الروايات</h3><p>غسان كنفاني</p><code>0247</code></article>
+        <article role="listitem"><span>رواية مترجمة</span><h3>عداء الطائرة الورقية</h3><p>خالد حسيني · ترجمة إسحق عبد المجيد</p><code>0139</code></article>
+        <article role="listitem"><span>وعي</span><h3>المركب الفارغ</h3><p>أوشو</p><code>0210</code></article>
+        <article role="listitem"><span>تطوير الذات</span><h3>أنت قوة مذهلة</h3><p>جين سينسيرو</p><code>0207</code></article>
+        <article role="listitem"><span>علاقات</span><h3>الرجال من المريخ…</h3><p>جون غراي</p><code>0211</code></article>
+        <article role="listitem"><span>علم نفس مبسط</span><h3>جلسات نفسية</h3><p>د. محمد إبراهيم</p><code>0266</code></article>
+      </div>
+      <div class="reading-summary reveal"><strong>38</strong><p>مدخلًا في سجل الكتب، منها <b>18 عنوانًا محددًا</b> و20 مادة بقيت «كتابًا غير محدد» بدل تخمين عنوان غير واضح.</p></div>
+    </section>
+
+    <section class="motherhood-note" aria-labelledby="motherhood-title">
+      <div class="note-number">10</div>
+      <div class="reveal">
+        <p class="kicker">الأمومة في خطابها المنشور</p>
+        <h2 id="motherhood-title">القراءة والحرفة والطبيعة<br>داخل اليوم العادي</h2>
+      </div>
+      <div class="note-copy reveal">
+        <p>تظهر الأمومة في الحساب من خلال القراءة المشتركة والأنشطة اليدوية واللعب والطبيعة والاحتفال. القيمة الأدبية هنا ليست جمع تفاصيل عن الطفل، بل سؤال كيف تغيّر الأمومة إيقاع الكتابة ونظرة القاصة إلى الطفولة.</p>
+        <p class="privacy"><strong>حد الخصوصية:</strong> لا يتعرف الموقع على أشخاص من وجوههم، ولا ينشر معلومات تعريفية عن الطفل أو الأسرة.</p>
+        <a class="ref" href="#source-notes">[RAWAN-0107—0167]</a>
+      </div>
+    </section>
+
+    <section class="award-section" aria-labelledby="award-title">
+      <div class="award-image reveal"><img src="assets/rashid-award.jpg" alt="رسالة تهنئة بالفوز في جائزة راشد بن حميد للثقافة والعلوم" loading="lazy"></div>
+      <div class="award-copy reveal">
+        <p class="kicker light">11 · محطة موثقة</p>
+        <h2 id="award-title">فوزٌ في الدورة<br>الحادية والأربعين</h2>
+        <p>تثبت رسالة مؤسسية فوز روان في جائزة راشد بن حميد للثقافة والعلوم. لا يظهر في المادة المحفوظة اسم العمل أو الفئة أو الترتيب، ولذلك تبقى هذه التفاصيل سؤالًا مفتوحًا بدل ملئها بالتخمين.</p>
+        <span class="evidence high">B · مصدر مؤسسي · ثقة مرتفعة</span>
+        <code>RAWAN-0321</code>
+      </div>
+    </section>
+
+    <section class="section archive" id="archive" aria-labelledby="archive-title">
+      <header class="section-heading reveal">
+        <p class="kicker">12 · وراء هذه السيرة</p>
+        <h2 id="archive-title">أرشيفٌ قابل للمراجعة<br>لا حكاية بلا مراجع</h2>
+        <p>كل نتيجة مهمة مرتبطة بملف أو أكثر. المعلومات المشكوك فيها لا تدخل الحقائق المؤكدة.</p>
+      </header>
+      <div class="archive-dashboard">
+        <div class="donut-card reveal">
+          <div class="donut" style="--value:86.24"><span>86.2%</span></div>
+          <h3>فحص كامل</h3><p>282 ملفًا فُحص كاملًا. 45 فيديو فُحص بصريًا بالكامل، وبقي الصوت بحاجة إلى تفريغ بشري.</p>
+        </div>
+        <div class="confidence-card reveal">
+          <h3>توزيع الثقة في الأدلة</h3>
+          <div class="bar-row"><span>مرتفعة</span><div><i style="--w:86.2%"></i></div><strong>313</strong></div>
+          <div class="bar-row"><span>متوسطة</span><div><i style="--w:13.8%"></i></div><strong>50</strong></div>
+          <div class="bar-row"><span>منخفضة</span><div><i style="--w:0%"></i></div><strong>0</strong></div>
+          <p>العناصر غير المقروءة لم تتحول إلى ادعاءات منخفضة الثقة؛ نُقلت إلى قائمة «غير مؤكد».</p>
+        </div>
+        <div class="evidence-legend reveal">
+          <h3>كيف تُقرأ الإشارات؟</h3>
+          <dl>
+            <div><dt>A</dt><dd>تصريح مباشر منها</dd></div>
+            <div><dt>B</dt><dd>مصدر مؤسسي أو صحفي</dd></div>
+            <div><dt>C</dt><dd>محتوى سياقي في الحساب</dd></div>
+            <div><dt>D</dt><dd>قراءة تحليلية من عدة مواد</dd></div>
+            <div><dt>E</dt><dd>غير مؤكد أو ناقص</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section class="open-questions" aria-labelledby="questions-title">
+      <p class="kicker light">13 · ما يزال خارج الإطار</p>
+      <h2 id="questions-title">أسئلةٌ تستحق أن تبدأ<br>منها المقابلة</h2>
+      <ol>
+        <li><span>01</span><p>متى أصبح «خارج الإطار» مشروع مجموعة، لا قصصًا منفصلة؟</p></li>
+        <li><span>02</span><p>كيف توازنين بين الغموض الذي يدعو للتأمل والغموض الذي قد يبعد القارئ؟</p></li>
+        <li><span>03</span><p>ماذا غيرت المناظرات في طريقة بناء الحجة داخل المقال أو المشهد القصصي؟</p></li>
+        <li><span>04</span><p>لماذا تعرضين مراحل الرسم، لا اللوحة النهائية وحدها؟</p></li>
+        <li><span>05</span><p>ما العمل أو الفئة المرتبطة بفوز جائزة راشد بن حميد؟</p></li>
+        <li><span>06</span><p>هل المشروع المقبل امتداد لأسئلة «خارج الإطار» أم قطيعة معها؟</p></li>
+      </ol>
+      <p class="questions-meta">من أصل <strong>52 سؤالًا موثقًا</strong> في ملف المقابلة الكامل.</p>
+    </section>
+
+    <section class="source-notes section" id="source-notes" aria-labelledby="sources-title">
+      <header class="section-heading compact reveal">
+        <p class="kicker">ملاحظات المصدر</p>
+        <h2 id="sources-title">حدود الدقة</h2>
+      </header>
+      <div class="source-columns reveal">
+        <p><strong>المصدر:</strong> جميع الصور والفيديوهات نُزّلت من حساب <span dir="ltr">@w__rawan</span>. لكن وجود نص في الحساب لا يعني دائمًا أن روان كتبته؛ فالموقع يميز الاقتباس وإعادة النشر ورأي القارئ والمادة المؤسسية.</p>
+        <p><strong>قيد الصوت:</strong> 45 فيديو تحتوي صوتًا لم يتوفر له تفريغ عربي موثوق. لم تُنسب أقوال مسموعة غير مفرغة إلى روان.</p>
+        <p><strong>قيد الزمن:</strong> نطاق 2017–2026 هو نطاق الأرشيف المحفوظ، لا تاريخًا كاملًا لبدايتها الأدبية.</p>
+        <p><strong>قيد الكتاب:</strong> ظهر الغلاف في ديسمبر 2023، والترويج ربطه بمعرض مسقط 2024؛ يوم الإصدار القانوني الدقيق غير ظاهر.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div><span class="brand-mark">ر</span><p><strong>روان ناصر الكلبانية</strong><br>سيرة أدبية مبنية على أرشيف منشور</p></div>
+    <p>327 ملفًا · 363 دليلًا · مراجعة حذرة تحترم الخصوصية</p>
+    <a href="#top">إلى الأعلى ↑</a>
+  </footer>
+
+  <dialog class="lightbox" id="lightbox">
+    <button id="lightboxClose" aria-label="إغلاق الصورة">×</button>
+    <img id="lightboxImage" alt="عرض مكبر">
+  </dialog>
+  <noscript><p class="noscript">الموقع قابل للقراءة دون JavaScript، لكن المرشحات والحركات تحتاج تفعيله.</p></noscript>
+</body>
+</html>
